@@ -1,4 +1,4 @@
-# SmartScan Wireframe (SNHU Project)
+# SmartScan Wireframe
 This project is a wireframe prototype for a healthy food scanning app.
 
 ## Overview
